@@ -1,0 +1,342 @@
+{
+ "maj": "30 novembre 2026",
+ "scrutin": {
+  "t1": "dimanche 18 avril 2027",
+  "t2": "dimanche 2 mai 2027",
+  "om": "samedi 17 avril et samedi 1er mai en outre-mer, à cause du décalage horaire",
+  "fixee": "dates arrêtées au Conseil des ministres du 1er juillet 2026",
+  "mandat": "le mandat en cours expire le 13 mai 2027"
+ },
+ "etapes": [
+  [
+   "2026",
+   "Début de la période pré-électorale",
+   "L'État et les collectivités limitent leurs campagnes de communication publique jusqu'au scrutin.",
+   1
+  ],
+  [
+   "7 févr. 2027",
+   "Décret de convocation des électeurs",
+   "Au plus tard dix semaines avant le premier tour. Sa publication ouvre la période de recueil des parrainages."
+  ],
+  [
+   "12 mars 2027",
+   "Dernier jour des parrainages",
+   "Les 500 signatures doivent être parvenues au Conseil constitutionnel, au plus tard le sixième vendredi avant le premier tour."
+  ],
+  [
+   "26 mars 2027",
+   "Liste officielle des candidats",
+   "Le Conseil constitutionnel vérifie les parrainages, arrête la liste et la publie. C'est seulement à ce moment qu'une personne est officiellement candidate."
+  ],
+  [
+   "18 avr. 2027",
+   "Premier tour",
+   "Dimanche. Samedi 17 avril dans les collectivités d'outre-mer."
+  ],
+  [
+   "2 mai 2027",
+   "Second tour",
+   "Dimanche. Samedi 1er mai dans les collectivités d'outre-mer. Pas de second tour si un candidat obtient la majorité absolue au premier."
+  ]
+ ],
+ "regles": {
+  "parrainages": "500 signatures d'élus habilités (parlementaires, maires, conseillers départementaux et régionaux…), venant d'au moins 30 départements ou collectivités d'outre-mer, sans qu'un seul territoire dépasse un dixième du total.",
+  "unicite": "Un élu ne parraine qu'un seul candidat, et son choix est irrévocable. Les parrainages sont rendus publics — l'Association des maires de France demandait encore en 2026 qu'ils redeviennent anonymes, estimant que leur publicité dissuade des maires.",
+  "envoi": "Envoi au Conseil constitutionnel par voie postale, avec signature manuscrite. La voie électronique, repoussée au 1er janvier 2027, pourrait être ouverte à titre optionnel.",
+  "filtre": "Ce filtre réduit fortement le nombre de candidats : ils étaient 12 en 2022, 11 en 2017 et 10 en 2012, pour plusieurs dizaines de candidatures annoncées."
+ },
+ "candidats": [
+  [
+   "Nathalie Arthaud",
+   "Lutte ouvrière",
+   "Extrême gauche",
+   "déclarée",
+   "8 déc. 2025"
+  ],
+  [
+   "Anasse Kazib",
+   "Révolution permanente",
+   "Extrême gauche",
+   "déclaré",
+   ""
+  ],
+  [
+   "Jean-Luc Mélenchon",
+   "La France insoumise",
+   "Gauche",
+   "déclaré",
+   ""
+  ],
+  [
+   "Clémentine Autain",
+   "L'APRÈS",
+   "Gauche",
+   "déclarée",
+   ""
+  ],
+  [
+   "François Ruffin",
+   "Debout !",
+   "Gauche",
+   "déclaré",
+   ""
+  ],
+  [
+   "Juan Branco",
+   "Sans étiquette",
+   "Gauche",
+   "déclaré",
+   ""
+  ],
+  [
+   "Fabien Roussel",
+   "Parti communiste français",
+   "Gauche",
+   "déclaré",
+   "validé par les adhérents le 6 sept. 2026"
+  ],
+  [
+   "Raphaël Glucksmann",
+   "Place publique",
+   "Gauche",
+   "déclaré",
+   "vainqueur de la primaire sociale-démocrate"
+  ],
+  [
+   "Karim Bouamrane",
+   "Parti socialiste",
+   "Gauche",
+   "déclaré",
+   "hors primaire"
+  ],
+  [
+   "Emmanuel Maurel",
+   "Gauche républicaine et socialiste",
+   "Gauche",
+   "déclaré",
+   ""
+  ],
+  [
+   "Jérôme Guedj",
+   "Parti socialiste",
+   "Gauche",
+   "déclaré",
+   ""
+  ],
+  [
+   "Marine Tondelier",
+   "Les Écologistes",
+   "Écologistes",
+   "déclarée",
+   ""
+  ],
+  [
+   "Delphine Batho",
+   "Génération Écologie",
+   "Écologistes",
+   "déclarée",
+   "26 nov. 2025"
+  ],
+  [
+   "Bernard Cazeneuve",
+   "La Convention",
+   "Centre gauche",
+   "déclaré",
+   ""
+  ],
+  [
+   "Natacha Polony",
+   "Sans étiquette",
+   "Divers",
+   "déclarée",
+   "14 oct. 2026"
+  ],
+  [
+   "Édouard Philippe",
+   "Horizons",
+   "Centre",
+   "déclaré",
+   ""
+  ],
+  [
+   "Gabriel Attal",
+   "Renaissance",
+   "Centre",
+   "déclaré",
+   ""
+  ],
+  [
+   "Olivier Becht",
+   "Apparenté Renaissance",
+   "Centre",
+   "déclaré",
+   "24 sept. 2026"
+  ],
+  [
+   "Bruno Retailleau",
+   "Les Républicains",
+   "Droite",
+   "déclaré",
+   ""
+  ],
+  [
+   "David Lisnard",
+   "Nouvelle Énergie",
+   "Droite",
+   "déclaré",
+   ""
+  ],
+  [
+   "Xavier Bertrand",
+   "Nous France",
+   "Droite",
+   "déclaré",
+   "26 août 2026"
+  ],
+  [
+   "Dominique de Villepin",
+   "La France humaniste",
+   "Droite",
+   "déclaré",
+   "20 nov. 2026"
+  ],
+  [
+   "Marine Le Pen",
+   "Rassemblement national",
+   "Droite nationale",
+   "déclarée",
+   "pourvoi en cassation en cours sur son inéligibilité"
+  ],
+  [
+   "Éric Zemmour",
+   "Reconquête",
+   "Droite nationale",
+   "déclaré",
+   "17 sept. 2026"
+  ],
+  [
+   "Nicolas Dupont-Aignan",
+   "Debout la France",
+   "Souverainistes",
+   "déclaré",
+   "19 sept. 2026"
+  ],
+  [
+   "Florian Philippot",
+   "Les Patriotes",
+   "Souverainistes",
+   "déclaré",
+   ""
+  ],
+  [
+   "François Asselineau",
+   "Union populaire républicaine",
+   "Souverainistes",
+   "déclaré",
+   "31 août 2023"
+  ],
+  [
+   "Clara Egger",
+   "Solution démocratique",
+   "Divers",
+   "déclarée",
+   ""
+  ],
+  [
+   "Mira Markovic",
+   "Parti animaliste",
+   "Divers",
+   "déclarée",
+   ""
+  ],
+  [
+   "Antoine Mikolajczak",
+   "Équinoxe",
+   "Divers",
+   "déclaré",
+   ""
+  ],
+  [
+   "Francis Lalanne",
+   "France Libre",
+   "Divers",
+   "déclaré",
+   ""
+  ]
+ ],
+ "total_declare": 31,
+ "total_source": "franceinfo, liste actualisée au 30 novembre 2026 ; 31 candidatures sont détaillées ici, le décompte de presse en recensait davantage à cette date",
+ "sondage": {
+  "source": "moyenne de 74 sondages, sondage-presidentielle.fr",
+  "date": "26 novembre 2026",
+  "lignes": [
+   [
+    "Marine Le Pen",
+    33.3,
+    -1.0
+   ],
+   [
+    "Jean-Luc Mélenchon",
+    18.0,
+    0.7
+   ],
+   [
+    "Édouard Philippe",
+    12.0,
+    -1.8
+   ],
+   [
+    "Raphaël Glucksmann",
+    11.7,
+    -0.7
+   ],
+   [
+    "David Lisnard",
+    10.0,
+    1.8
+   ],
+   [
+    "Gabriel Attal",
+    6.3,
+    -1.7
+   ],
+   [
+    "Bruno Retailleau",
+    6.0,
+    -1.1
+   ],
+   [
+    "Éric Zemmour",
+    3.5,
+    -0.3
+   ],
+   [
+    "Marine Tondelier",
+    2.5,
+    -0.3
+   ],
+   [
+    "Nicolas Dupont-Aignan",
+    2.0,
+    0.0
+   ],
+   [
+    "Dominique de Villepin",
+    2.0,
+    0.2
+   ],
+   [
+    "Fabien Roussel",
+    1.9,
+    -0.1
+   ],
+   [
+    "Nathalie Arthaud",
+    0.8,
+    0.1
+   ]
+  ],
+  "avert": "Un sondage n'est pas un résultat. Les hypothèses testées changent d'un institut à l'autre, et plusieurs candidatures ne sont pas encore tranchées."
+ }
+}
